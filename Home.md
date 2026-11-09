@@ -14,6 +14,12 @@ Browser-based text, encoding and hashing utilities that never send your data to 
 - Regex tester and JSON utilities
 - Everything runs locally - no file upload required
 
+## Guides & References
+
+- **[FreeOnlineTools.top - Browser-based Utilities FAQ](FAQ)** — This FAQ answers common questions about the browser-based utilities available on FreeOnlineTools.top. The tool
+- **[FreeOnlineTools.top - Browser-based Utilities — Glossary](Glossary)** — This glossary defines common terms used across the browser-based utilities on [Free online tools for developer
+- **[FreeOnlineTools.top - Browser-based Utilities — Tools & Use Cases](Tools)** — This page outlines core categories of utilities hosted on FreeOnlineTools.top, their standard functionality, a
+
 ## Technical Articles
 
 ### [10 Practical free tools to streamline personal, creative and small team daily workflows](https://github.com/niceyayale/freeonlinetools-top-web/wiki/10-practical-free-tools-to-streamline-personal-creative-and-)
