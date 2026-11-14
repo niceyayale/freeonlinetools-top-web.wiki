@@ -16,9 +16,7 @@ Browser-based text, encoding and hashing utilities that never send your data to 
 
 ## Guides & References
 
-- **[FreeOnlineTools.top - Browser-based Utilities FAQ](FAQ)** — This FAQ answers common questions about the browser-based utilities available on FreeOnlineTools.top. The tool
-- **[FreeOnlineTools.top - Browser-based Utilities — Glossary](Glossary)** — This glossary defines common terms used across the browser-based utilities on [Free online tools for developer
-- **[FreeOnlineTools.top - Browser-based Utilities — Tools & Use Cases](Tools)** — This page outlines core categories of utilities hosted on FreeOnlineTools.top, their standard functionality, a
+*Coming soon.*
 
 ## Technical Articles
 
