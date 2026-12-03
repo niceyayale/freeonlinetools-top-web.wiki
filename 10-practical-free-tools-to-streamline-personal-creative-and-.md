@@ -70,7 +70,7 @@ The curated tools listed in this guide do not have hidden fees, mandatory upgrad
 
 ## About FreeOnlineTools.top - Browser-based Utilities
 
-Browser-based text, encoding and hashing utilities that never send your data to a server
+Free online tools for developers - Image, PDF, JSON, Base64, hash, QR and more
 
 ## Links
 

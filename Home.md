@@ -4,7 +4,7 @@
 
 ## About
 
-Browser-based text, encoding and hashing utilities that never send your data to a server
+Free online tools for developers - Image, PDF, JSON, Base64, hash, QR and more
 
 ## Features
 
